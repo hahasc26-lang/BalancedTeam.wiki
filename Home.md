@@ -53,6 +53,6 @@
 
 ## Quick Start in 30 Seconds
 
-1. Drop `BalancedTeam-1.1.3.jar` into your server's `plugins/` folder.
+1. Drop `BalancedTeam-x.x.x.jar` into your server's `plugins/` folder.
 2. Start the server (SQLite is enabled by default with zero configuration required).
 3. Type `/team` in-game to open the interactive team dashboard!
